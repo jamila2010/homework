@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    color: black;
+    text-align: center;
+    align-items: center;
+}
+h1,ul li{
+    cursor: pointer;
+}
+.navbar{
+    display: flex;
+    padding: 5px 30px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+.addUser{
+    padding: 5px 20px;
+    background: seashell;
+    border: 2px solid navajowhite;
+    border-radius: 8px;
+    
+}

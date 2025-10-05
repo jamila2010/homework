@@ -1,0 +1,36 @@
+.App {
+  text-align: center;
+  font-family: sans-serif;
+}
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+button{
+  background:navajowhite;
+  padding: 10px 15px;
+  cursor: pointer;
+  border: 2px solid navajowhite;
+  border-radius: 8px;
+  margin-top: 10px;
+  &:hover{
+    background-color: white;
+    border: 2px solid navajowhite;
+  }
+}
+.card{
+  border: 2px solid peachpuff;
+  margin: 15px 600px;
+  padding-bottom: 25px;
+}
+
+

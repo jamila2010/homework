@@ -1,0 +1,34 @@
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+form label{
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+form button{
+border: none;
+border-radius: 8px;
+font-size: 17px;
+padding: 5px 10px;
+cursor: pointer;
+border: 2px solid khaki ;
+&:hover{
+background-color: inherit;
+border: 2px solid khaki ;
+}
+}
+form input{
+    outline: 1px solid khaki;
+    border: 1px solid khaki ;
+    border-radius: 8px;
+    padding: 5px 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
